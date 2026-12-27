@@ -17,6 +17,32 @@ make
 
 Arguments: number of philosophers, time to die, time to eat, time to sleep (milliseconds), and an optional target number of meals per philosopher.
 
+## Example simulation
+
+```sh
+./philo 3 800 100 100 2
+```
+
+Actual excerpt from a macOS run:
+
+```text
+0 1 has taken a fork
+0 1 has taken a fork
+0 1 is eating
+0 3 has taken a fork
+0 2 has taken a fork
+100 1 is sleeping
+100 3 has taken a fork
+100 3 is eating
+100 2 has taken a fork
+100 2 is eating
+200 3 is sleeping
+200 2 is sleeping
+200 1 is thinking
+```
+
+The first field is elapsed milliseconds, the second is the philosopher ID, and the remainder is the state transition. Thread scheduling and exact times differ between runs.
+
 ## Implementation notes
 
 The detailed walkthrough below documents the data structures, fork assignment, timing, threads, supervisor, and error handling of this implementation.
