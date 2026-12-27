@@ -1,14 +1,25 @@
-<h1 align="center">
-	philosophers
-</h1>
+<h1 align="center">Philosophers</h1>
 
-<p align="center">
-  <img src="https://github.com/riceset/riceset/blob/main/42_badges/philosopherse.png" alt="Philosophers 42 project badge"/>
-</p>
+<p align="center"><b><i>A C implementation of the dining philosophers concurrency problem.</i></b></p>
 
-## Summary
-> <i>Philosophers is a 42 school project designed around Edsger Dijkstra's famous dining philosophers problem. For this project, we must learn about concurrent</i>
-> <i>programming. Here, we must find a solution to the problem using only threads and mutexes.</i>
+## Overview
+
+A 42 systems-programming exercise exploring POSIX threads, mutexes, shared state and synchronization. Philosophers compete for forks; a supervisor monitors their state and the simulation's stopping conditions.
+
+## Build and run
+
+```sh
+git clone https://github.com/riceset/Philosophers.git
+cd Philosophers
+make
+./philo 5 800 200 200 7
+```
+
+Arguments: number of philosophers, time to die, time to eat, time to sleep (milliseconds), and an optional target number of meals per philosopher.
+
+## Implementation notes
+
+The detailed walkthrough below documents the data structures, fork assignment, timing, threads, supervisor, and error handling of this implementation.
 
 ## Organizing data
 
