@@ -2,6 +2,11 @@
 
 <p align="center"><b><i>A C implementation of the dining philosophers concurrency problem.</i></b></p>
 
+<p align="center"><img src="docs/assets/demo.png" alt="Excerpt of a newly executed three-philosopher simulation. Scheduling times vary." width="760"></p>
+
+*Excerpt of a newly executed three-philosopher simulation. Scheduling times vary. Terminal transcript rendered as PNG.*
+
+
 ## Overview
 
 A 42 systems-programming exercise exploring POSIX threads, mutexes, shared state and synchronization. Philosophers compete for forks; a supervisor monitors their state and the simulation's stopping conditions.
